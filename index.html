@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IT Markaz CRM</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>IT O‘quv Markaz CRM</h1>
+
+<div class="form">
+    <input type="text" id="name" placeholder="Ism">
+    <input type="text" id="course" placeholder="Kurs">
+
+    <select id="duration">
+        <option value="1">1 oylik</option>
+        <option value="12">1 yillik</option>
+    </select>
+
+    <input type="number" id="present" placeholder="Kelgan dars">
+    <input type="number" id="absent" placeholder="Kelmagan dars">
+
+    <button onclick="addStudent()">Qo‘shish</button>
+</div>
+
+<table>
+    <thead>
+        <tr>
+            <th>Ism</th>
+            <th>Kurs</th>
+            <th>To‘lov</th>
+            <th>Kelgan</th>
+            <th>Kelmagan</th>
+            <th>Status</th>
+            <th>O‘chirish</th>
+        </tr>
+    </thead>
+    <tbody id="studentList"></tbody>
+</table>
+
+<script src="script.js"></script>
+</body>
+</html>
